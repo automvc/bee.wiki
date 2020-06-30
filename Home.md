@@ -1,7 +1,7 @@
 Welcome to the bee wiki!
 
-**JavaWeb、微服务开发利器**
-[ORM框架Bee讲解(一): 十分钟就能入门](https://github.com/automvc/bee/wiki/(%E4%B8%80):-%E5%8D%81%E5%88%86%E9%92%9F%E5%B0%B1%E8%83%BD%E5%85%A5%E9%97%A8)
+**JavaWeb、微服务开发利器**  
+[ORM框架Bee讲解(一): 十分钟就能入门](https://github.com/automvc/bee/wiki/(%E4%B8%80):-%E5%8D%81%E5%88%86%E9%92%9F%E5%B0%B1%E8%83%BD%E5%85%A5%E9%97%A8)  
  重点关注4个接口:Suid,SuidRich,PreparedSql,MoreTable  
 ORM框架Bee讲解(二)：SuidRich接口,单表操作都不需要写sql  
 ORM框架Bee讲解(三): 深入了解Bee框架的配置  
