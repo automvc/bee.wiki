@@ -20,7 +20,7 @@ public <T> int update(T entity);
 方法名为， **updateBy** ，即通过条件进行更新。    
 当然，还可以用IncludeType指定是否要包含null , 空字符。    
 
-相关例子：    [(五): 复杂查询(面向对象方式)](https://github.com/automvc/bee/wiki/5%E3%80%81%E5%A4%8D%E6%9D%82%E6%9F%A5%E8%AF%A2(%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E6%96%B9%E5%BC%8F)
+相关例子：    [(五): 复杂查询(面向对象方式)](https://github.com/automvc/bee/wiki/5%E3%80%81%E5%A4%8D%E6%9D%82%E6%9F%A5%E8%AF%A2(%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E6%96%B9%E5%BC%8F))
 
  **2. 某一字段同时出现在set和where部分**     
 如转账，先要查询某用户的账户余额是否够，然后才能转。    
@@ -53,7 +53,7 @@ suidRich.update(entity,condition);
 若字段p每次增加的值由字段step配置，则写为：    
 condition.setAdd("p", "step");    
 
-相关例子：    [(五): 复杂查询(面向对象方式)](https://github.com/automvc/bee/wiki/5%E3%80%81%E5%A4%8D%E6%9D%82%E6%9F%A5%E8%AF%A2(%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E6%96%B9%E5%BC%8F)
+相关例子：    [(五): 复杂查询(面向对象方式)](https://github.com/automvc/bee/wiki/5%E3%80%81%E5%A4%8D%E6%9D%82%E6%9F%A5%E8%AF%A2(%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E6%96%B9%E5%BC%8F))
 
 
  **4. 复杂where条件**     
