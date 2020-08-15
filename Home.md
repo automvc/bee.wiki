@@ -25,3 +25,6 @@ Welcome to the ORM Bee wiki!
 [ORM框架Bee讲解(十一)：如何设计ORM架构及Bee源码分析](https://github.com/automvc/bee/wiki/11%E3%80%81%E5%A6%82%E4%BD%95%E8%AE%BE%E8%AE%A1ORM%E6%9E%B6%E6%9E%84%E5%8F%8ABee%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90
 )  
 [ORM框架Bee讲解(十二)：为什么需要一个新的ORM框架](https://github.com/automvc/bee/wiki/12%E3%80%81%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9C%80%E8%A6%81%E4%B8%80%E4%B8%AA%E6%96%B0%E7%9A%84ORM%E6%A1%86%E6%9E%B6)  
+[ORM框架Bee讲解(十三)：update高级用法说明](https://github.com/automvc/bee/wiki/13%E3%80%81update%E9%AB%98%E7%BA%A7%E7%94%A8%E6%B3%95%E8%AF%B4%E6%98%8E)  
+[ORM框架Bee讲解(十四)：读写分离一主多从, 仅分库等多数据源使用指南](https://github.com/automvc/bee/wiki/14%E3%80%81%E8%AF%BB%E5%86%99%E5%88%86%E7%A6%BB%E4%B8%80%E4%B8%BB%E5%A4%9A%E4%BB%8E,-%E4%BB%85%E5%88%86%E5%BA%93%E7%AD%89%E5%A4%9A%E6%95%B0%E6%8D%AE%E6%BA%90%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)  
+[ORM框架Bee讲解(十五)：同库分表使用指南](https://github.com/automvc/bee/wiki/15%E3%80%81%E5%90%8C%E5%BA%93%E5%88%86%E8%A1%A8%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)  
