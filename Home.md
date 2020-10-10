@@ -1,5 +1,9 @@
 Welcome to the ORM Bee wiki!
 
+
+[Quick Start](https://github.com/automvc/bee/wiki/Quick-Start)  
+
+
 **JavaWeb、微服务开发利器**  
 [ORM框架Bee讲解(一): 十分钟就能入门](https://github.com/automvc/bee/wiki/1%E3%80%81%E5%8D%81%E5%88%86%E9%92%9F%E5%B0%B1%E8%83%BD%E5%85%A5%E9%97%A8
 )  
